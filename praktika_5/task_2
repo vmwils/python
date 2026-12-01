@@ -1,0 +1,6 @@
+def imt_calculator(ves, rost):
+    return ves / (rost * rost)
+ves, rost = map(float, input('введите ваш вес (в кг) и рост (в метрах): ').split())
+imt = imt_calculator(ves, rost)
+
+print(f'индекс массы тела (ИМТ): {imt:.1f}')
