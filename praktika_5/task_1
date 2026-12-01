@@ -1,1 +1,11 @@
+STAVKA = 0.13
 
+def stavka_calculator(dohod):
+    return (dohod * STAVKA)
+dohod = float(input('введите доход: '))
+
+nalog = stavka_calculator(dohod)
+na_hands = dohod - nalog
+print(f'общая сумма дохода: {dohod:.2f} руб')
+print(f'сумма рассчитанного налога: {nalog:.2f} руб')
+print(f'сумма "на руки" после вычета налога: {na_hands:.2f}')
