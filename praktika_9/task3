@@ -1,1 +1,19 @@
+remaining_price = int(input("введите сумму:"))
+coins_count = 0
 
+while remaining_price > 0:
+    if remaining_price >= 25:
+        count = remaining_price // 25
+        remaining_price -= count * 25
+    elif remaining_price >= 10:
+        count = remaining_price // 10
+        remaining_price -= count * 10
+    elif remaining_price >= 5:
+        count = remaining_price // 5
+        remaining_price -= count * 5
+    else:
+        count = remaining_price
+        remaining_price = 0
+    coins_count += count
+
+print(f'{coins_count}')
