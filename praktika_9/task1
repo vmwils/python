@@ -1,1 +1,8 @@
+limit = int(input('введите натуральное число '))
+current_num = 0
 
+while current_num < limit:
+    if not (5 <= current_num <= 9 or 17 <= current_num <= 37 or 78 <= current_num <= 87):
+        print(f'{current_num}')
+
+    current_num += 1
