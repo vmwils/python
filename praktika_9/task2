@@ -1,1 +1,12 @@
+name = input('введите имя:')
+count = 0
+between = False
 
+while name != 'Левон':
+    if between:
+        count += 1
+    if name == 'Александра':
+        between = True
+    name = input('введите имя:')
+
+print(f'между Александрой и Леоном: {count}')
