@@ -1,1 +1,10 @@
+temperatura = float(input('Введите вашу температуру: '))
+davlenie = int(input('Введите ваше давление: '))
+puls = int(input('Введите ваш пульс: '))
 
+if (36 <= temperatura <= 37) and (110 <= davlenie <= 130) and (60 <= puls <= 100):
+    print('Нормальное состояние')
+elif (temperatura < 35 or temperatura > 38) or (davlenie < 105 or davlenie > 140) or (puls < 55 or puls > 110):
+    print('Требуется врач')
+else:
+    print('Легкое недомогание')
